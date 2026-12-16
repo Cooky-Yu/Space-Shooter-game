@@ -1,0 +1,21 @@
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:#070b1b;color:#eef5ff;font-family:system-ui,Segoe UI,Arial,sans-serif}
+body{display:flex;justify-content:center;align-items:center;padding:18px}
+.shell{width:min(100%,1020px);text-align:center}
+h1{font-size:clamp(1.6rem,4vw,2.5rem);letter-spacing:.15em;color:#70e5ff;margin:0}
+header p{margin:4px 0 15px;color:#a7b7d8}
+.game-wrap{position:relative;width:100%;aspect-ratio:16/9;border:2px solid #4b76a3;border-radius:12px;overflow:hidden;background:#050b1d;box-shadow:0 0 32px #0d376855}
+canvas{display:block;width:100%;height:100%}
+.overlay{position:absolute;inset:0;background:#030916db;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:20px;gap:12px}
+.overlay.hidden{display:none}
+.overlay h2{font-size:clamp(1.4rem,3vw,2rem);margin:0}
+.overlay p{margin:0;color:#d4e4fa;line-height:1.5;max-width:520px}
+button{border:1px solid #75b9d3;border-radius:9px;background:#163752;color:#e7faff;font-weight:750;font-size:1rem;padding:10px 20px;cursor:pointer}
+#startButton{background:#65e3ff;color:#071323;border:0;font-size:1.1rem;padding:13px 26px}
+button:hover:not(:disabled),button:focus-visible{background:#b4f3ff;color:#071323;outline:2px solid #fff;outline-offset:2px}
+button:disabled{opacity:.4;cursor:not-allowed}
+.hud{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:12px 5px;color:#8fe7ff;font-weight:700}
+#health{color:#ff829a}
+.toolbar{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.help{color:#b9c8df;margin:12px 0 4px;font-size:.95rem}
+@media(max-width:600px){body{padding:10px}.help{font-size:.8rem}.overlay p{font-size:.85rem}.hud{font-size:.85rem}.toolbar button{padding:9px 13px}}
